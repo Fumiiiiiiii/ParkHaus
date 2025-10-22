@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>ParkHaus</title>
+  <link rel="stylesheet" href="dashboard.css"/>
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="logo">ParkHaus Admin</div>
+      <nav>
+        <ul>
+          <li class="active" data-section="dashboard">Dashboard</li>
+          <li data-section="allBookings">All Bookings</li>
+          <li data-section="users">Users</li>
+          <li data-section="manageSlots">Manage Slots</li>
+          <li data-section="settings">Settings</li>
+          <li id="logoutBtn">Logout</li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <section id="dashboard" class="content active">
+        <h1>Welcome, Admin!</h1>
+        <div class="cards">
+          <div class="card">
+            <h3>Total Users</h3>
+            <p id="totalUsers">0</p>
+        </div>
+          <div class="card">
+            <h3>Total Bookings</h3>
+            <p id="totalBookingsAdmin">0</p>
+        </div>
+        </div>
+      </section>
+
+      <section id="allBookings" class="content">
+        <h2>All Bookings</h2>
+        <table>
+          <thead>
+            <tr>
+                <th>User</th>
+                <th>Plate</th>
+                <th>Vehicle</th>
+                <th>Contact</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+          <tbody id="adminBookings">
+
+          </tbody>
+        </table>
+        <button id="saveStatusBtn">Save Changes</button>
+      </section>
+
+      <section id="users" class="content">
+        <h2>Registered Users</h2>
+        <ul id="userList"></ul>
+      </section>
+
+      <section id="manageSlots" class="content">
+        <h2>Manage Slots</h2>
+        <form id="slotForm">
+          <label>Set total slots</label>
+          <input type="number" id="totalSlotsInput" min="1" />
+          <label>Reserved limit</label>
+          <input type="number" id="reservedLimitInput" min="0" />
+          <button type="submit">Apply</button>
+        </form>
+      </section>
+
+      <section id="settings" class="content">
+        <h2>Settings</h2>
+        <form id="addUserForm">
+          <input type="text" id="newUsername" placeholder="New username" required />
+          <input type="password" id="newPassword" placeholder="Password" required />
+          <button type="submit">Add User</button>
+        </form>
+        <ul id="userManagementList"></ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="admin-dashboard.js"></script>
+</body>
+</html>

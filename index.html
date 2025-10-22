@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ParkHaus</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container" id="container">
+    <div class="form-container user-container">
+      <form id="userLoginForm">
+        <h1>User Login</h1>
+        <p class="lead">Sign in with your user account</p>
+        <input type="text" id="userUsername" placeholder="Username" required />
+        <input type="password" id="userPassword" placeholder="Password" required />
+        <button type="submit">Login</button>
+       
+      </form>
+    </div>
+
+    <div class="form-container admin-container">
+      <form id="adminLoginForm">
+        <h1>Admin Login</h1>
+        <p class="lead">Sign in with your admin account</p>
+        <input type="text" id="adminUsername" placeholder="Admin Username" required />
+        <input type="password" id="adminPassword" placeholder="Admin Password" required />
+        <button type="submit">Login</button>
+      </form>
+    </div>
+
+    <div class="form-container register-container">
+      <form id="registerForm">
+        <input type="text" id="registerUsername" placeholder="Username" required />
+        <input type="password" id="registerPassword" placeholder="Password" required />
+        <button type="submit">Register</button>
+        <button type="button" id="backToLogin" class="ghost">Back to Login</button>
+      </form>
+    </div>
+
+    <div class="overlay-container">
+      <div class="overlay">
+        <div class="overlay-panel overlay-left">
+          <h1>Welcome Back!</h1>
+          <p>To keep connected, please login with your user account</p>
+          <button class="ghost" id="userLoginBtn">User Login</button>
+        </div>
+        <div class="overlay-panel overlay-right">
+          <h1>Hello, Admin!</h1>
+          <p>Login with your admin credentials to access the dashboard</p>
+          <button class="ghost" id="adminLoginBtn">Admin Login</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

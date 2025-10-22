@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ParkHaus</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="logo">ParkHaus</div>
+      <nav>
+        <ul>
+          <li class="active" data-section="dashboard">Dashboard</li>
+          <li data-section="book">Book Parking</li>
+          <li data-section="myBookings">My Bookings</li>
+          <li data-section="availableSlots">View Available Slot</li>
+          <li data-section="profile">Profile</li>
+          <li id="logoutBtn">Logout</li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <section id="dashboard" class="content active">
+        <h1>Welcome, <span id="usernameDisplay">user</span>!</h1>
+        <div class="cards">
+          <div class="card">
+            <h3>Total Bookings</h3>
+            <p id="totalBookings">0</p>
+          </div>
+          <div class="card">
+            <h3>Next Booking</h3>
+            <p id="nextBooking">None</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="book" class="content">
+        <h2>Book a Parking Slot</h2>
+        <form id="bookingForm">
+          <input type="text" name="plate" placeholder="Plate Number" required />
+          <input type="text" name="vehicle" placeholder="Vehicle Type" required />
+          <input type="text" name="contact" placeholder="Contact Number" required />
+          <button type="submit">Book</button>
+        </form>
+      </section>
+
+      <section id="myBookings" class="content">
+        <h2>My Bookings</h2>
+        <table>
+          <thead>
+            <tr><th>Plate Number</th><th>Vehicle Type</th><th>Contact</th><th>Action</th></tr>
+          </thead>
+          <tbody id="userBookings"></tbody>
+        </table>
+      </section>
+
+      <section id="availableSlots" class="content">
+        <h2>Parking Slot Availability</h2>
+        <div class="slot-cards">
+          <div class="slot-card"><h3>Available</h3><p id="availableSlotView">0</p>
+        </div>
+          <div class="slot-card"><h3>Occupied</h3><p id="occupiedSlotView">0</p>
+        </div>
+          <div class="slot-card"><h3>Reserved</h3><p id="reservedSlotView">0</p>
+        </div>
+        </div>
+      </section>
+
+      <section id="profile" class="content">
+        <h2>Profile</h2>
+        <p>Username: <span id="profileUsername">user</span></p>
+        <p>Role: User</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="user-dashboard.js"></script>
+</body>
+</html>
